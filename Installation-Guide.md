@@ -99,7 +99,7 @@ You will now need to make a few changes to the contents of the `isle-server` dir
 
 Otherwise, you want to override the JSON files in this folder. 
 
-By default, we use `[Mailgun][mailgun]` to send email notifications. The **mailgun.json** file should look as follows:
+By default, we use [Mailgun][mailgun] to send email notifications. The **mailgun.json** file should look as follows:
 
 ```json
 {
@@ -143,7 +143,7 @@ We suggest to use [nginx][nginx] as the web server for the ISLE server program. 
 $ sudo apt install nginx
 ```
 
-The `isle-server` repository contains server configuration files for use with [nginx][nginx]. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
+The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
 $ sudo cp -R /path/to/isle-server/etc/nginx /etc/nginx
