@@ -8,4 +8,4 @@ This repository contains the code for the backend server of ISLE.
 
 ## Installation
 
-- Guide
+- [Guide](https://github.com/isle-project/isle-server/wiki/Installation-Guide)
