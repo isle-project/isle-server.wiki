@@ -10,7 +10,7 @@ Running the server requires the following software tools:
 * [Node.js][node-js]: JavaScript runtime (version `>= 10.0`)
 * [MongoDB][mongodb]: NoSQL document database
 
-The ISLE server should run on a POSIX-based system (preferably a Linux distribution). For this guide, we assume that you are on the latest Ubuntu LTS release. The steps will be similar for other distributions, but might need to be slightly adapted.
+The ISLE server should run on a POSIX-based system (preferably a Linux distribution). For this guide, we assume that you are on the latest Ubuntu LTS release. The steps will be similar for other distributions (e.g., Debian or CentOS), but might need to be slightly adapted.
 
 ### Installing Node.js
 
