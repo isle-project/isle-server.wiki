@@ -110,7 +110,7 @@ By default, we use [Mailgun][mailgun] to send email notifications. The **mailgun
 
 where `<user>` and `<pass>` are your [Mailgun][mailgun] credentials.
 
-The `tokens.json` file is a JSON file with two keys:
+The **tokens.json** file is a JSON file with two keys:
 
 ```json
 {
