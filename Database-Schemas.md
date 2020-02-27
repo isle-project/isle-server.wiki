@@ -21,7 +21,20 @@ As of February 2020, the isle-server program has the following tables:
 
 ## Namespace
 
+- owners: array of [users](#user) who are course owners 
+- title: name of the namespace (has to be **unique**)
+- description: description of namespace
+- announcements: array of [announcements](#announcement) for the namespace
+
 ## Cohort
+
+- title: name of the cohort (has to be **unique**)
+- namespace: [namespace](#namespace) of the cohort
+- members: array of [users](#user) enrolled in the cohort
+- startDate: start date for the cohort (by default current date)
+- endDate: end date for the cohort
+- private: Boolean controlling whether users should be able to self-register for the cohort
+- emailFilter: regular expression string restricting which users can view and register for the cohort
 
 ## Lesson
 
