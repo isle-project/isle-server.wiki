@@ -9,3 +9,4 @@ This repository contains the code for the backend server of ISLE.
 ## Installation
 
 - [Guide](https://github.com/isle-project/isle-server/wiki/Installation-Guide)
+- [Database Schemas](https://github.com/isle-project/isle-server/wiki/Database-Schemas)
