@@ -24,8 +24,8 @@ As of February 2020, the isle-server program has the following tables:
 ## Namespace
 
 - _owners_: array of [users](#user) who are course owners 
-- _title_: name of the namespace (has to be **unique**)
-- _description_: description of namespace
+- _title_: name of the namespace (has to be **unique**, be at least three characters long and not contain any spaces)
+- _description_: description of namespace (at least three characters long)
 - _announcements_: array of [announcements](#announcement) for the namespace
 - _createdAt_: date the namespace was created
 - _updatedAt_: date the namespace was last updated
@@ -43,7 +43,7 @@ As of February 2020, the isle-server program has the following tables:
 ## Lesson
 
 - _namespace_: [namespace](#namespace) the lesson belongs to
-- _title_: name of the lesson
+- _title_: name of the lesson (has to be **unique** for the given namespace and can only consist of lowercase characters without spaces)
 - _description_: lesson description
 - _active_: Boolean controlling whether lesson can be accessed by users and is visible in the dashboard for users enrolled in the [namespace](#namespace)
 - _public_: Boolean controlling whether lesson should be visible in the gallery for other [users](#user) with `writeAccess` (instructors etc.)
