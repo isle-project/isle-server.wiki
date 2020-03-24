@@ -163,6 +163,20 @@ Finally, restart [nginx][nginx].
 $ sudo service nginx restart
 ```
 
+## Start the ISLE server program
+
+Navigate again into the isle-server directory. To start the server program in the background, we advise to use a program like [pm2][pm2] to ensure that the process runs continuously. As `sudo`, install it with the command
+
+```bash
+npm install pm2 -g
+```
+
+With `pm2`, we can start the server as follows:  
+
+```bash
+pm2 start lib/index.js --name isle-server
+```
+
 The ISLE server should now be up and running and accept requests!
 
 You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
@@ -177,3 +191,4 @@ You will also want to install the [isle-dashboard][isle-dashboard] on your remot
 [nginx]: https://www.nginx.com/
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [isle-editor]: https://github.com/isle-project/isle-editor
+[pm2]: https://github.com/Unitech/pm2
