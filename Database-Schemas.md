@@ -12,6 +12,7 @@ As of February 2020, the isle-server program has the following tables:
 - _enrolledNamespaces_: [namespaces](#namespace) the user is enrolled in as a student
 - _picture_: path to the user's profile picture (can be uploaded on profile page of the isle-dashboard)
 - _writeAccess_: boolean controlling whether the user can create new courses (default: `false`)
+- _administrator_: boolean indicating whether the user is an administrator (default: `false` aside from first registered user)
 - _score_: user's accumulated score
 - _spentTime_: time user has spent on ISLE
 - _lessonData_: [lesson](#lesson)-specific user data (e.g., progress & time spent per lesson)
