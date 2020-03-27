@@ -204,7 +204,7 @@ apt-get install jitsi-meet-tokens
 -   Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file of the cloned isle-server repository. 
 -   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional) of the Jitsi Meet instance.
 
-You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
+Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
 [git]: http://git-scm.com/
 [node-js]: https://nodejs.org/en/
@@ -218,4 +218,4 @@ You will also want to install the [isle-dashboard][isle-dashboard] on your remot
 [isle-editor]: https://github.com/isle-project/isle-editor
 [jitsi]: https://jitsi.org/
 [pm2]: https://github.com/Unitech/pm2
-[jtw]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
+[jwt]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
