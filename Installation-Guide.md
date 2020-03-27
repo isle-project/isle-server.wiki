@@ -184,7 +184,24 @@ The ISLE server should now be up and running and accept requests!
 To enable the video conference capabilities in ISLE, which are powered by [Jitsi][jitsi], you need to connect to a specified Jitsi server. 
 
 -   To setup a new Jitsi server, follow the instructions in their [Quick Install guide](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md). As of March 2020, installing Jitsi on Ubuntu 16.04 should work out of the box when following these instructions; other distributions or newer Ubuntu versions yield installation issues that have to be manually resolved.
--   Once the previous step is completed or if you already have a Jitsi server running, change the Prosody configuration to use [JSON web tokens](https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md) for authentication. Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file. 
+
+-   Install `prosody`:
+
+```bash
+wget https://packages.prosody.im/debian/pool/main/p/prosody-trunk/prosody-trunk_1nightly747-1~xenial_amd64.deb
+```
+```bash
+dpkg -i prosody-trunk_1nightly747-1~xenial_amd64.deb
+```
+
+-   Install `jitsi-meet-tokens via command
+
+```bash
+apt-get install jitsi-meet-tokens
+```
+
+-   Change the Prosody configuration to use [JSON web tokens][jwt] for authentication. 
+-   Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file of the cloned isle-server repository. 
 -   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional) of the Jitsi Meet instance.
 
 You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
@@ -201,3 +218,4 @@ You will also want to install the [isle-dashboard][isle-dashboard] on your remot
 [isle-editor]: https://github.com/isle-project/isle-editor
 [jitsi]: https://jitsi.org/
 [pm2]: https://github.com/Unitech/pm2
+[jtw]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
