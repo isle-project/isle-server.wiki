@@ -194,7 +194,7 @@ wget https://packages.prosody.im/debian/pool/main/p/prosody-trunk/prosody-trunk_
 dpkg -i prosody-trunk_1nightly747-1~xenial_amd64.deb
 ```
 
--   Install `jitsi-meet-tokens via command
+-   Install `jitsi-meet-tokens` via command
 
 ```bash
 apt-get install jitsi-meet-tokens
