@@ -143,7 +143,7 @@ We suggest to use [nginx][nginx] as the web server for the ISLE server program. 
 $ sudo apt install nginx
 ```
 
-The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
+The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] confinpm install -g npmguration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
 $ sudo cp -R /path/to/isle-server/etc/nginx /etc/nginx
@@ -179,6 +179,13 @@ pm2 start lib/index.js --name isle-server
 
 The ISLE server should now be up and running and accept requests!
 
+## Setting up Jitsi (optional)
+
+To enable the video conference capabilities in ISLE, which are powered by [Jitsi][jitsi], you need to connect to a specified Jitsi server. 
+
+-   To setup a new Jitsi server, follow the instructions in their [Quick Install guide](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md).
+-   Once the previous step is completed or if you already have a Jitsi server running, change the Prosody configuration to use JSON web tokens for authentication (See: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md). Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file. Finally, the `server` field in `credentials/jitsi.json` should be set to the FQDN of the Jitsi Meet instance (See: https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional)
+
 You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
 [git]: http://git-scm.com/
@@ -191,4 +198,5 @@ You will also want to install the [isle-dashboard][isle-dashboard] on your remot
 [nginx]: https://www.nginx.com/
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [isle-editor]: https://github.com/isle-project/isle-editor
+[jitsi]: https://jitsi.org/
 [pm2]: https://github.com/Unitech/pm2
