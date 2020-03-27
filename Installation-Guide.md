@@ -185,7 +185,7 @@ To enable the video conference capabilities in ISLE, which are powered by [Jitsi
 
 -   To setup a new Jitsi server, follow the instructions in their [Quick Install guide](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md).
 -   Once the previous step is completed or if you already have a Jitsi server running, change the Prosody configuration to use JSON web tokens for authentication (See: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md). Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file. 
--   Finally, the `server` field in `credentials/jitsi.json` should be set to the FQDN of the Jitsi Meet instance (See: https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional)
+-   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN of the Jitsi Meet instance](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional)
 
 You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
