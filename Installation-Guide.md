@@ -7,7 +7,7 @@ This tutorial will walk you through the steps to set up an instance of the ISLE 
 Running the server requires the following software tools:
 
 * [git][git]: version control
-* [Node.js][node-js]: JavaScript runtime (version `>= 10.0`)
+* [Node.js][node-js]: JavaScript runtime (version `>= 10.0`)ee: 
 * [MongoDB][mongodb]: NoSQL document database
 
 The ISLE server should run on a POSIX-based system (preferably a Linux distribution). For this guide, we assume that you are on the latest Ubuntu LTS release. The steps will be similar for other distributions (e.g., Debian or CentOS), but might need to be slightly adapted.
@@ -184,8 +184,8 @@ The ISLE server should now be up and running and accept requests!
 To enable the video conference capabilities in ISLE, which are powered by [Jitsi][jitsi], you need to connect to a specified Jitsi server. 
 
 -   To setup a new Jitsi server, follow the instructions in their [Quick Install guide](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md).
--   Once the previous step is completed or if you already have a Jitsi server running, change the Prosody configuration to use JSON web tokens for authentication (See: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md). Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file. 
--   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN of the Jitsi Meet instance](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional)
+-   Once the previous step is completed or if you already have a Jitsi server running, change the Prosody configuration to use [JSON web tokens](https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md) for authentication. Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file. 
+-   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional) of the Jitsi Meet instance.
 
 You will also want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
