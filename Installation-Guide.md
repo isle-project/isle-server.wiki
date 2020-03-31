@@ -204,6 +204,21 @@ apt-get install jitsi-meet-tokens
 -   Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file of the cloned isle-server repository. 
 -   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional) of the Jitsi Meet instance.
 
+## Jibri for Jitsi Recordings + Live Streaming (optional)
+
+The following video tutorial describes the steps involved in setting up one or more Jibri instances on other servers for recording Jitsi Meet sessions in ISLE:
+
+https://jitsi.org/news/learn-how-to-live-stream-and-record-on-your-jitsi-meet-install/
+
+Troubleshooting: In case of Java errors encountered the logs in `/var/log/jitsi/jibri`, it is advised to [install Java 8][install-java8]. 
+
+To set it as the default:
+
+```bash
+sudo update-java-alternatives --list
+sudo update-java-alternatives --set java-1.8.0-openjdk-amd64
+```
+
 Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
 [git]: http://git-scm.com/
@@ -214,6 +229,7 @@ Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on you
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [lets-encrypt]: https://letsencrypt.org/
 [nginx]: https://www.nginx.com/
+[install-java8]: https://tecadmin.net/install-oracle-java-8-ubuntu-via-ppa/
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [isle-editor]: https://github.com/isle-project/isle-editor
 [jitsi]: https://jitsi.org/
