@@ -204,6 +204,8 @@ apt-get install jitsi-meet-tokens
 -   Make sure that the Prosody `app_id` and `app_secret` match corresponding `appId` and `appSecret` fields in the `credentials/jitsi.json` file of the cloned isle-server repository. 
 -   Finally, the `server` field in `credentials/jitsi.json` should be set to the [FQDN](https://github.com/jitsi/jitsi-meet/blob/master/doc/quick-install.md#set-up-the-fully-qualified-domain-name-fqdn-optional) of the Jitsi Meet instance.
 
+- To change the default appearance of Jitsi meet, the `interface_config.js` file in `/usr/share/jitsi-meet` should be updated. Refer to the version of the file inside the `config` folder of this repository for the Jitsi interface configuration used in ISLE.
+
 ## Jibri for Jitsi Recordings + Live Streaming (optional)
 
 The following video tutorial describes the steps involved in setting up one or more [Jibri][jibri] instances on other servers for recording Jitsi Meet sessions in ISLE:
