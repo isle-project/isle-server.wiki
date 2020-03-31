@@ -206,9 +206,19 @@ apt-get install jitsi-meet-tokens
 
 ## Jibri for Jitsi Recordings + Live Streaming (optional)
 
-The following video tutorial describes the steps involved in setting up one or more Jibri instances on other servers for recording Jitsi Meet sessions in ISLE:
+The following video tutorial describes the steps involved in setting up one or more [Jibri][jibri] instances on other servers for recording Jitsi Meet sessions in ISLE:
 
 https://jitsi.org/news/learn-how-to-live-stream-and-record-on-your-jitsi-meet-install/
+
+Newer versions of Chrome require an additional step. From the Jibri README.md file:
+
+> Add chrome managed policies file and set CommandLineFlagSecurityWarningsEnabled to false. It will hide warnings in Chrome. You can set it like so:
+
+
+```bash
+mkdir -p /etc/opt/chrome/policies/managed
+echo '{ "CommandLineFlagSecurityWarningsEnabled": false }' >>/etc/opt/chrome/policies/managed/managed_policies.json
+```
 
 Troubleshooting: In case of Java errors encountered the logs in `/var/log/jitsi/jibri`, it is advised to [install Java 8][install-java8]. 
 
@@ -232,6 +242,7 @@ Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on you
 [install-java8]: https://tecadmin.net/install-oracle-java-8-ubuntu-via-ppa/
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [isle-editor]: https://github.com/isle-project/isle-editor
+[jibri]: https://github.com/jitsi/jibri
 [jitsi]: https://jitsi.org/
 [pm2]: https://github.com/Unitech/pm2
 [jwt]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
