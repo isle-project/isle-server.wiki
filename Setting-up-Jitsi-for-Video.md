@@ -50,3 +50,6 @@ To set it as the default:
 sudo update-java-alternatives --list
 sudo update-java-alternatives --set java-1.8.0-openjdk-amd64
 ```
+
+## Setting up Jigasi with Asterisk/FreePBX for Dial-in & Dial-Out (optional)
+
