@@ -53,3 +53,5 @@ sudo update-java-alternatives --set java-1.8.0-openjdk-amd64
 
 ## Setting up Jigasi with Asterisk/FreePBX for Dial-in & Dial-Out (optional)
 
+[jibri]: https://github.com/jitsi/jibri
+[jitsi]: https://jitsi.org/
