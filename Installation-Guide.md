@@ -192,7 +192,5 @@ Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on you
 [install-java8]: https://tecadmin.net/install-oracle-java-8-ubuntu-via-ppa/
 [isle-dashboard]: https://github.com/isle-project/isle-dashboard
 [isle-editor]: https://github.com/isle-project/isle-editor
-[jibri]: https://github.com/jitsi/jibri
-[jitsi]: https://jitsi.org/
 [pm2]: https://github.com/Unitech/pm2
 [jwt]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
