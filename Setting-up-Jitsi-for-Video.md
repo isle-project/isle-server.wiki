@@ -53,7 +53,7 @@ sudo update-java-alternatives --set java-1.8.0-openjdk-amd64
 
 ## Setting up Jigasi with Asterisk/FreePBX for Dial-in & Dial-Out (optional)
 
-If you need the ability for participants to dial into ongoing video calls via their phone or to invite attendees via phone, Jigasi in conjunction with a SIP Provider may be used. Asterisk and FreePBX, a GUI sitting on top of it, constitute a good option.
+If you need the ability for participants to dial into ongoing video calls via their phone or to invite attendees via phone, Jigasi in conjunction with a SIP (session initiation protocol) Provider may be used. Asterisk and FreePBX, a GUI sitting on top of it, constitute a good option.
 
 The following series of tutorials called "Transparent Telephony" by Randall Degges provide a great overview of VOIP, how to setup Asterisk + FreePBX, and further background material:
 
@@ -64,24 +64,24 @@ The following series of tutorials called "Transparent Telephony" by Randall Degg
 We write the code for our extension to the file `etc/asterisk/extensions_override_freepbx.conf`:
 
 ```
-[ext-local]exten => 06525,1,Set(__RINGTIMER=${IF($["${DB(AMPUSER/06521/ringtimer)}" > "0"]?
-${DB(AMPUSER/06525/ringtimer)}:${RINGTIMER_DEFAULT})})
-exten => 06525,2(getmeeting),Playback(conf-getconfno)
-exten => 06525,3,Read(Pin,beep,20)
-exten => 06525,4,Verbose(result is: ${Pin})
-exten => 06525,5,SayDigits(${Pin},m)
-exten => 06525,6,AGI(jitsi_curling.sh,${Pin})
-exten => 06525,7,Verbose(result is: ${JITSI})
-exten => 06525,8,GotoIf($["${JITSI}" = "false}"]?invalidnum:joinmeeting)
-exten => 06525,9(invalidnum),Playback(conf-invalid)
-exten => 06525,10,Goto(getmeeting)
-exten => 06525,11(joinmeeting),Set(HASH(__SIPHEADERS,Jitsi-Conference-Room)=${JITSI})
-exten => 06525,12,Playback(auth-thankyou)
-exten => 06525,13,playback(conf-placeintoconf)
-exten => 06525,14,SayAlpha(${JITSI})
-exten => 06525,15,Macro(exten-vm,novm,06525,0,0,0)
-exten => 06525,16(dest),Set(__PICKUPMARK=)
-exten => 06525,17,Goto(${IVR_CONTEXT},return,1)
+[ext-local]exten => 9999,1,Set(__RINGTIMER=${IF($["${DB(AMPUSER/06521/ringtimer)}" > "0"]?
+${DB(AMPUSER/9999/ringtimer)}:${RINGTIMER_DEFAULT})})
+exten => 9999,2(getmeeting),Playback(conf-getconfno)
+exten => 9999,3,Read(Pin,beep,20)
+exten => 9999,4,Verbose(result is: ${Pin})
+exten => 9999,5,SayDigits(${Pin},m)
+exten => 9999,6,AGI(jitsi_curling.sh,${Pin})
+exten => 9999,7,Verbose(result is: ${JITSI})
+exten => 9999,8,GotoIf($["${JITSI}" = "false}"]?invalidnum:joinmeeting)
+exten => 9999,9(invalidnum),Playback(conf-invalid)
+exten => 9999,10,Goto(getmeeting)
+exten => 9999,11(joinmeeting),Set(HASH(__SIPHEADERS,Jitsi-Conference-Room)=${JITSI})
+exten => 9999,12,Playback(auth-thankyou)
+exten => 9999,13,playback(conf-placeintoconf)
+exten => 9999,14,SayAlpha(${JITSI})
+exten => 9999,15,Macro(exten-vm,novm,9999,0,0,0)
+exten => 9999,16(dest),Set(__PICKUPMARK=)
+exten => 9999,17,Goto(${IVR_CONTEXT},return,1)
 ```
 
 [jibri]: https://github.com/jitsi/jibri
