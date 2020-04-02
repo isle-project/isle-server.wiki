@@ -61,6 +61,14 @@ The following series of tutorials called "Transparent Telephony" by Randall Degg
 2. [Installing Asterisk](https://www.rdegges.com/2010/transparent-telephony-part-2-installing-asterisk/)
 3. [Making and Receiving Calls Using VoIP](https://www.rdegges.com/2010/transparent-telephony-part-3-making-and-receiving-calls-using-voip/)
 
+```
+net.java.sip.communicator.impl.protocol.sip.acc1403273890647.ACCOUNT_UID=SIP\:<extension_id>@<host>:5060
+net.java.sip.communicator.impl.protocol.sip.acc1403273890647.PASSWORD=<base64_encoded_secret}
+net.java.sip.communicator.impl.protocol.sip.acc1403273890647.PROTOCOL_NAME=SIP
+net.java.sip.communicator.impl.protocol.sip.acc1403273890647.SERVER_ADDRESS=<host>
+net.java.sip.communicator.impl.protocol.sip.acc1403273890647.USER_ID=<extension_id>@<host>
+```
+
 We write the code for our extension to the file `etc/asterisk/extensions_override_freepbx.conf`:
 
 ```
