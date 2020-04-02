@@ -87,3 +87,4 @@ exten => 9999,17,Goto(${IVR_CONTEXT},return,1)
 [jibri]: https://github.com/jitsi/jibri
 [jitsi]: https://jitsi.org/
 [install-java8]: https://tecadmin.net/install-oracle-java-8-ubuntu-via-ppa/
+[jwt]: https://github.com/jitsi/lib-jitsi-meet/blob/master/doc/tokens.md
