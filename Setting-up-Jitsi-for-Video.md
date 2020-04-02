@@ -64,7 +64,7 @@ The following series of tutorials called "Transparent Telephony" by Randall Degg
 We write the code for our extension to the file `etc/asterisk/extensions_override_freepbx.conf`:
 
 ```
-[ext-local]exten => 9999,1,Set(__RINGTIMER=${IF($["${DB(AMPUSER/06521/ringtimer)}" > "0"]?
+[ext-local]exten => 9999,1,Set(__RINGTIMER=${IF($["${DB(AMPUSER/9999/ringtimer)}" > "0"]?
 ${DB(AMPUSER/9999/ringtimer)}:${RINGTIMER_DEFAULT})})
 exten => 9999,2(getmeeting),Playback(conf-getconfno)
 exten => 9999,3,Read(Pin,beep,20)
