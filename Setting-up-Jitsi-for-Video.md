@@ -53,6 +53,14 @@ sudo update-java-alternatives --set java-1.8.0-openjdk-amd64
 
 ## Setting up Jigasi with Asterisk/FreePBX for Dial-in & Dial-Out (optional)
 
+If you need the ability for participants to dial into ongoing video calls via their phone or to invite attendees via phone, Jigasi in conjunction with a SIP Provider may be used. Asterisk and FreePBX, a GUI sitting on top of it, constitute a good option.
+
+The following series of tutorials called "Transparent Telephony" by Randll Degges provide a great overview of VOIP, how to setup Asterisk + FreePBX, and further background material:
+
+1. [An Introduction](https://www.rdegges.com/2009/transparent-telephony-part-1-an-introduction/)
+2. [Installing Asterisk](https://www.rdegges.com/2010/transparent-telephony-part-2-installing-asterisk/)
+3. [Making and Receiving Calls Using VoIP](https://www.rdegges.com/2010/transparent-telephony-part-3-making-and-receiving-calls-using-voip/)
+
 We write the code for our extension to the file `etc/asterisk/extensions_override_freepbx.conf`:
 
 ```
