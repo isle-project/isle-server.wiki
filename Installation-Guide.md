@@ -177,6 +177,20 @@ With `pm2`, we can start the server as follows:
 pm2 start lib/index.js --name isle-server
 ```
 
+## Automatically restart on reboot
+
+To restart the ISLE server on system reboot, initialize the `pm2` startup script via:
+
+```bash
+pm2 startup
+```
+
+You can save the currently running `pm2` processes to the startup script via
+
+```bash
+pm2 save
+```
+
 The ISLE server should now be up and running and accept requests!
 
 Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
