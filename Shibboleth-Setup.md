@@ -9,3 +9,9 @@ Additional changes to be made are the following:
 ```
 <Handler type="Session" Location="/Session" showAttributeValues="false" contentType="application/json"/>
 ```
+
+2. Provide a custom email address for the support contact, e.g.
+
+```
+<Errors supportContact="pburckhardt@outlook.com"
+```
