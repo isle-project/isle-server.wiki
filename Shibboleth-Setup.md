@@ -15,3 +15,16 @@ Additional changes to be made are the following:
 ```
 <Errors supportContact="pburckhardt@outlook.com"
 ```
+
+
+To restart the Apache-2 Server:
+
+```
+service httpd restart
+```
+
+To restart `shibd`, we can do
+
+```
+service shibd restart
+```
