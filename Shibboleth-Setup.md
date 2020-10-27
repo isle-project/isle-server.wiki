@@ -19,12 +19,12 @@ Additional changes to be made are the following:
 
 To restart the Apache-2 Server:
 
-```
+```bash
 service httpd restart
 ```
 
 To restart `shibd`, we can do
 
-```
+```bash
 service shibd restart
 ```
