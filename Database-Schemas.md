@@ -86,6 +86,12 @@ As of November 2020, the isle-server program has the following tables:
 
 ## Event
 
+- _time_: time when event should occur (in milliseconds since the epoch)
+- _type_: event type 
+- _data_: object with the relevant event data
+- _done_: Boolean indicating whether event has been processed
+- _user_: [user](#user) who created the event
+
 ## Ticket
 
 - _title_: ticket title
@@ -97,8 +103,16 @@ As of November 2020, the isle-server program has the following tables:
 - _platform_: object with platform information (web browser, operating system) of user who filed the ticket
 - _done_: Boolean indicating whether the ticket has been closed
 - _priority_: one of `Low`, `Middle`, or `High` to designate the urgency with which the ticket has to be addressed
-- _messages_: array of ticket messages
+- _messages_: array of [ticket messages](#TicketMessage) 
 - _attachments_: array of [files](#file) attached to the ticket
+
+## TicketMessage
+
+- _body_: message body
+- _author_: name of user who sent the message
+- _email_: email of user who sent the message
+- _picture_: picture of user who sent the message
+- _attachments_: array of [files](#file) attached to the message
 
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
