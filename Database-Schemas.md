@@ -1,6 +1,6 @@
 The isle-server program uses [mongoDB][mongo-db] as its database. As a noSQL document store, [mongoDB][mongo-db] allows data in the database to have a flexible schema. The ISLE server interacts with the database through the [mongoose][mongoose] library, which does provide a schema-based model for the application data.
 
-As of February 2020, the isle-server program has the following tables:
+As of November 2020, the isle-server program has the following tables:
 
 ## User
 
@@ -28,6 +28,7 @@ As of February 2020, the isle-server program has the following tables:
 - _title_: name of the namespace (has to be **unique**, be at least three characters long and not contain any spaces)
 - _description_: description of namespace (at least three characters long)
 - _announcements_: array of [announcements](#announcement) for the namespace
+- _enableTicketing_: Boolean indicating whether the ticketing system should be enabled for the respective namespace
 - _createdAt_: date the namespace was created
 - _updatedAt_: date the namespace was last updated
 
@@ -49,6 +50,7 @@ As of February 2020, the isle-server program has the following tables:
 - _active_: Boolean controlling whether lesson can be accessed by users and is visible in the dashboard for users enrolled in the [namespace](#namespace)
 - _public_: Boolean controlling whether lesson should be visible in the gallery for other [users](#user) with `writeAccess` (instructors etc.)
 - _metadata_: object holding lesson metadata
+- _lockUntil_: `Event` encoding at which time the lesson should be unlocked, i.e. be set from inactive to active
 - _createdAt_: date the lesson was created
 - _updatedAt_: date the lesson was last updated
 
@@ -81,6 +83,22 @@ As of February 2020, the isle-server program has the following tables:
 - _lesson_: [lesson](#lesson) during which session action was collected
 - _type_: type of recorded action
 - _data_: object holding action data
+
+## Event
+
+## Ticket
+
+- _title_: ticket title
+- _description_: description of the problem
+- _component_: name of component for which the problem occurs (defaulting to `General`)
+- _namespace_: [namespace](#namespace) for which the lesson was filed
+- _lesson_: [lesson](#lesson) on which problem occurred (can be empty)
+- _user_: [user](#user) who filed the ticket
+- _platform_: object with platform information (web browser, operating system) of user who filed the ticket
+- _done_: Boolean indicating whether the ticket has been closed
+- _priority_: one of `Low`, `Middle`, or `High` to designate the urgency with which the ticket has to be addressed
+- _messages_: array of ticket messages
+- _attachments_: array of [files](#file) attached to the ticket
 
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
