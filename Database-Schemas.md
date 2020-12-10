@@ -135,21 +135,21 @@ As of November 2020, the isle-server program has the following tables:
 
 ## OverviewStatistics
 
-- _nUsers_: 
-- _nInstructors_:
-- _nLessons_: 
-- _nCohorts_:
-- _nNamespaces_:
-- _nSessionData_:
-- _nEvents_: 
-- _nFiles_:
-- _nTickets_: 
-- _nOpenTickets_:
-- _nClosedTickets_:
+- _nUsers_: number of registered [users](#user) at time when statistics were calculated
+- _nInstructors_: number of instructors at time when statistics were calculated
+- _nLessons_: number of [lessons](#lesson) at time when statistics were calculated
+- _nCohorts_: number of [cohorts](#cohort) at time when statistics were calculated
+- _nNamespaces_: number of [namespaces](#namespace) at time when statistics were calculated
+- _nSessionData_: number of [sessiondata](#sessiondata) at time when statistics were calculated
+- _nEvents_: number of [events](#event) at time when statistics were calculated
+- _nFiles_: number of [files](#file) at time when statistics were calculated
+- _nTickets_: number of [tickets](#ticket) at time when statistics were calculated
+- _nOpenTickets_: number of open [tickets](#ticket) at time when statistics were calculated
+- _nClosedTickets_: number of closed [tickets](#ticket) at time when statistics were calculated
 - _spentTime_: 
-- _dailyActiveUsers_:
-- _weeklyActiveUsers_:
-- _monthlyActiveUsers_: 
+- _dailyActiveUsers_: number of registered [users](#user) who signed in during the last 24 hours
+- _weeklyActiveUsers_: number of registered [users](#user) who signed in during the last 7 days
+- _monthlyActiveUsers_: number of registered [users](#user) who signed in during the last 30 days
 - _actionTypes_:
 
 [mongo-db]: https://www.mongodb.com/
