@@ -114,9 +114,20 @@ As of November 2020, the isle-server program has the following tables:
 - _picture_: picture of user who sent the message
 - _attachments_: array of [files](#file) attached to the message
 
+## CustomUserField
+
+- _name_:
+- _description_:
+- _type_: 
+- _position_: 
+- _options_:
+- _showOnProfile_:
+- _editableOnSignup_: 
+- _editableOnProfile_:
+
 ## Backup
 
-- _filename_: name of backup *.zip file (format: `backup_<mo>_<day>_<year>_<timestamp>.zip)
+- _filename_: name of backup *.zip file (format: `backup\_\<mo\>\_\<day\>\_\<year\>\_\<timestamp\>.zip)
 - _path_: full absolute file path
 - _size_: size of file (in bytes)
 
