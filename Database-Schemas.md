@@ -118,14 +118,14 @@ As of November 2020, the isle-server program has the following tables:
 
 ## CustomUserField
 
-- _name_:
-- _description_:
-- _type_: 
-- _position_: 
-- _options_:
-- _showOnProfile_:
-- _editableOnSignup_: 
-- _editableOnProfile_:
+- _name_: name of custom field for [users](#user) 
+- _description_: description of custom field for [users](#user) 
+- _type_: field type (can be one of `text` for free text, `checkbox` for a Boolean, or `dropdown` for a list of `options`)
+- _position_: non-negative integer giving the position of the field in the list of custom fields
+- _options_: an array of `options` (only applicable when `type` is set to `dropdown`)
+- _showOnProfile_: Boolean indicating whether the custom field is displayed on a user's profile page
+- _editableOnSignup_: Boolean indicating whether users should be prompted to enter a value for the custom field when signing up
+- _editableOnProfile_: Boolean indicating whether the custom field can be edited by users on their profile page
 
 ## Backup
 
@@ -146,11 +146,12 @@ As of November 2020, the isle-server program has the following tables:
 - _nTickets_: number of [tickets](#ticket) at time when statistics were calculated
 - _nOpenTickets_: number of open [tickets](#ticket) at time when statistics were calculated
 - _nClosedTickets_: number of closed [tickets](#ticket) at time when statistics were calculated
-- _spentTime_: 
+- _spentTime_: cumulative time all registered [users](#user) spent on ISLE until time when statistics were calculated
 - _dailyActiveUsers_: number of registered [users](#user) who signed in during the last 24 hours
 - _weeklyActiveUsers_: number of registered [users](#user) who signed in during the last 7 days
 - _monthlyActiveUsers_: number of registered [users](#user) who signed in during the last 30 days
-- _actionTypes_:
+- _actionTypes_: key-value pairs where the keys represent the available [action types][action-types] and the values are the corresponding counts of how many of the respective actions are currently stored in the [sessiondata](#sessiondata) table  
 
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
+[action-types]: https://github.com/isle-project/isle-editor/blob/master/%40isle-project/constants/actions.js
