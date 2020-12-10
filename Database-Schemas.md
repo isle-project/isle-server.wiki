@@ -19,8 +19,8 @@ As of November 2020, the isle-server program has the following tables:
 - _badges_: an array of the badges the user has acquired 
 - _anonEmail_: automatically generated random email address used to anonymize user 
 - _anonName_: automatically generated random full name used to anonymize user 
-- _customFields_:
-- _licensed_:
+- _customFields_: object with keys corresponding to the [CustomUserFields](#CustomUserField) and their values (if assigned to the respective user) 
+- _licensed_: Boolean indicating whether the backend server is running a licensed ISLE version
 - _createdAt_: date the user registered
 - _updatedAt_: date the user's data was last updated
 
