@@ -19,6 +19,8 @@ As of November 2020, the isle-server program has the following tables:
 - _badges_: an array of the badges the user has acquired 
 - _anonEmail_: automatically generated random email address used to anonymize user 
 - _anonName_: automatically generated random full name used to anonymize user 
+- _customFields_:
+- _licensed_:
 - _createdAt_: date the user registered
 - _updatedAt_: date the user's data was last updated
 
@@ -130,6 +132,25 @@ As of November 2020, the isle-server program has the following tables:
 - _filename_: name of backup *.zip file (format: `backup\_\<mo\>\_\<day\>\_\<year\>\_\<timestamp\>.zip)
 - _path_: full absolute file path
 - _size_: size of file (in bytes)
+
+## OverviewStatistics
+
+- _nUsers_: 
+- _nInstructors_:
+- _nLessons_: 
+- _nCohorts_:
+- _nNamespaces_:
+- _nSessionData_:
+- _nEvents_: 
+- _nFiles_:
+- _nTickets_: 
+- _nOpenTickets_:
+- _nClosedTickets_:
+- _spentTime_: 
+- _dailyActiveUsers_:
+- _weeklyActiveUsers_:
+- _monthlyActiveUsers_: 
+- _actionTypes_:
 
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
