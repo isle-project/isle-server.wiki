@@ -114,5 +114,11 @@ As of November 2020, the isle-server program has the following tables:
 - _picture_: picture of user who sent the message
 - _attachments_: array of [files](#file) attached to the message
 
+## Backup
+
+- _filename_: name of backup *.zip file (format: `backup_<mo>_<day>_<year>_<timestamp>.zip)
+- _path_: full absolute file path
+- _size_: size of file (in bytes)
+
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
