@@ -146,7 +146,7 @@ $ sudo apt install nginx
 The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
-$ sudo cp -R /path/to/isle-server/etc/nginx /etc/nginx
+$ sudo cp -R /path/to/isle-server/etc/nginx /etc/
 ```
 
 Warning: you might want to backup an existing `/etc/nginx` directory first via `sudo mv /etc/nginx /etc/nginx-backup`.
