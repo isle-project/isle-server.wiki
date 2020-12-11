@@ -143,7 +143,7 @@ We suggest to use [nginx][nginx] as the web server for the ISLE server program. 
 $ sudo apt install nginx
 ```
 
-The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] confinpm install -g npmguration directory, you can copy the contents of the configuration directory to `/etc`.
+The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
 $ sudo cp -R /path/to/isle-server/etc/nginx /etc/nginx
