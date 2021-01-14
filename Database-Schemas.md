@@ -123,6 +123,7 @@ As of November 2020, the isle-server program has the following tables:
 - _type_: field type (can be one of `text` for free text, `checkbox` for a Boolean, or `dropdown` for a list of `options`)
 - _position_: non-negative integer giving the position of the field in the list of custom fields
 - _options_: an array of `options` (only applicable when `type` is set to `dropdown`)
+- _userRelation_: optional field indicating whether custom field has a one to `one` or one to `many` relation to the user table, i.e. whether a value of the field is unique to one user or not
 - _showOnProfile_: Boolean indicating whether the custom field is displayed on a user's profile page
 - _editableOnSignup_: Boolean indicating whether users should be prompted to enter a value for the custom field when signing up
 - _editableOnProfile_: Boolean indicating whether the custom field can be edited by users on their profile page
@@ -132,6 +133,7 @@ As of November 2020, the isle-server program has the following tables:
 - _filename_: name of backup *.zip file (format: `backup\_\<mo\>\_\<day\>\_\<year\>\_\<timestamp\>.zip)
 - _path_: full absolute file path
 - _size_: size of file (in bytes)
+
 
 ## OverviewStatistics
 
@@ -143,6 +145,7 @@ As of November 2020, the isle-server program has the following tables:
 - _nSessionData_: number of [sessiondata](#sessiondata) at time when statistics were calculated
 - _nEvents_: number of [events](#event) at time when statistics were calculated
 - _nFiles_: number of [files](#file) at time when statistics were calculated
+- _nInstructors_: number of instructors (users with `writeAccess`) at time when statistics were calculated
 - _nTickets_: number of [tickets](#ticket) at time when statistics were calculated
 - _nOpenTickets_: number of open [tickets](#ticket) at time when statistics were calculated
 - _nClosedTickets_: number of closed [tickets](#ticket) at time when statistics were calculated
