@@ -1,6 +1,6 @@
 The isle-server program uses [mongoDB][mongo-db] as its database. As a noSQL document store, [mongoDB][mongo-db] allows data in the database to have a flexible schema. The ISLE server interacts with the database through the [mongoose][mongoose] library, which does provide a schema-based model for the application data.
 
-As of November 2020, the isle-server program has the following tables:
+As of January 2021, the isle-server program has the following tables:
 
 ## User
 
@@ -134,6 +134,26 @@ As of November 2020, the isle-server program has the following tables:
 - _path_: full absolute file path
 - _size_: size of file (in bytes)
 
+## StickyNote
+
+- _title_: title of the note
+- _body_: text content of the note
+- _left_: number between 0-1 giving the left position of the note
+- _top_: number between 0-1 giving the top position of the note
+- _user_: [user](#user) who created the note
+- _lesson_: [lesson](#lesson) for which the note was created
+- _visibility_: one of `private`, `public`, or `instructor` indicating who can view the note
+
+## TextEditorDocument
+
+- _id_: identifier of text editor the document belongs to
+- _namespace_: [namespace](#namespace) of the lesson with the text editor the document belongs to
+- _lesson_: [lesson](#lesson) with the text editor the document belongs to
+- _users_: array of [users](#user) who have worked on the document
+- _version_: numeric document version
+- _doc_: document JSON structure
+- _comments_: array of comments left on the document
+- _steps_: array of compressed steps constituting the document's history
 
 ## OverviewStatistics
 
