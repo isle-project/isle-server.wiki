@@ -72,7 +72,7 @@ $ sudo systemctl status mongodb
 You can install Git by running
 
 ```bash
-$ sudo apt-get install git-core
+$ sudo apt install git-core
 ```
 
 Afterwards, you can clone the git repository to acquire the source code:
