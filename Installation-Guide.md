@@ -133,7 +133,10 @@ Finally, you want to change the `etc/config.json` file. It looks like this:
 }
 ```
 
-You should change the `server` field to the server address from where your requests will be processed. Since ISLE requires HTTPS, you will need a SSL certificate and key. The paths for the certificate and key should be entered into the `certificate` and `key` fields, respectively. You will need to receive these files from a certificate authority. [Let's Encrypt][lets-encrypt] is a popular certificate authority which generates certificates for free. You can leave the `mongodb` field as-is unless you desire to host your MongoDB instance on a separate database server than your ISLE application server.
+You should change the `server` field to the server address from where your requests will be processed. Since ISLE requires HTTPS, you will need a SSL certificate and key. The paths for the certificate and key should be entered into the `certificate` and `key` fields, respectively. You will need to receive these files from a certificate authority. [Let's Encrypt][lets-encrypt] is a popular certificate authority which generates certificates for free ([Certbot][certbot] is an open-source tool that can automatically retrieve Let’s Encrypt certificates and also renew them at the appropriate times).
+
+ 
+You can leave the `mongodb` field as-is unless you desire to host your MongoDB instance on a separate database server than your ISLE application server.
 
 ## Setting up nginx
 
@@ -195,6 +198,7 @@ The ISLE server should now be up and running and accept requests!
 
 Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
 
+[certbot]: https://certbot.eff.org/instructions
 [git]: http://git-scm.com/
 [node-js]: https://nodejs.org/en/
 [mongodb]: https://mongodb.com
