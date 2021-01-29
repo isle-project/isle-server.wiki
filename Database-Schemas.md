@@ -16,11 +16,14 @@ As of January 2021, the isle-server program has the following tables:
 - _score_: user's accumulated score
 - _spentTime_: time user has spent on ISLE
 - _lessonData_: [lesson](#lesson)-specific user data (e.g., progress & time spent per lesson)
+- _lessonGrades_:
+- _lessonGradeMessages_:
 - _badges_: an array of the badges the user has acquired 
 - _anonEmail_: automatically generated random email address used to anonymize user 
 - _anonName_: automatically generated random full name used to anonymize user 
 - _customFields_: object with keys corresponding to the [CustomUserFields](#CustomUserField) and their values (if assigned to the respective user) 
-- _licensed_: Boolean indicating whether the backend server is running a licensed ISLE version
+- _twoFactorAuth_:
+- _twoFactorAuthSecret_:
 - _createdAt_: date the user registered
 - _updatedAt_: date the user's data was last updated
 
@@ -29,6 +32,7 @@ As of January 2021, the isle-server program has the following tables:
 - _owners_: array of [users](#user) who are course owners 
 - _title_: name of the namespace (has to be **unique**, be at least three characters long and not contain any spaces)
 - _description_: description of namespace (at least three characters long)
+- _lessons_: array of [lesson ids](#lesson) belonging to the namespace
 - _announcements_: array of [announcements](#announcement) for the namespace
 - _enableTicketing_: Boolean indicating whether the ticketing system should be enabled for the respective namespace
 - _createdAt_: date the namespace was created
