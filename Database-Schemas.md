@@ -112,6 +112,8 @@ As of January 2021, the isle-server program has the following tables:
 - _priority_: one of `Low`, `Middle`, or `High` to designate the urgency with which the ticket has to be addressed
 - _messages_: array of [ticket messages](#TicketMessage) 
 - _attachments_: array of [files](#file) attached to the ticket
+- _createdAt_: date the ticket was created
+- _updatedAt_: date the ticket was last updated
 
 ## TicketMessage
 
