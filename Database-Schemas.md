@@ -22,8 +22,8 @@ As of January 2021, the isle-server program has the following tables:
 - _anonEmail_: automatically generated random email address used to anonymize user 
 - _anonName_: automatically generated random full name used to anonymize user 
 - _customFields_: object with keys corresponding to the [CustomUserFields](#CustomUserField) and their values (if assigned to the respective user) 
-- _twoFactorAuth_:
-- _twoFactorAuthSecret_:
+- _twoFactorAuth_: Boolean indicating whether two-factor authentication is enabled
+- _twoFactorAuthSecret_: Base-32 encoded user-specific secret used for enabling two-factor authentication
 - _createdAt_: date the user registered
 - _updatedAt_: date the user's data was last updated
 
