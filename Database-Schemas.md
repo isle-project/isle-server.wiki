@@ -1,6 +1,6 @@
 The isle-server program uses [mongoDB][mongo-db] as its database. As a noSQL document store, [mongoDB][mongo-db] allows data in the database to have a flexible schema. The ISLE server interacts with the database through the [mongoose][mongoose] library, which does provide a schema-based model for the application data.
 
-As of January 2021, the isle-server program has the following tables:
+As of February 2021, the isle-server program has the following tables:
 
 ## User
 
