@@ -15,9 +15,9 @@ As of January 2021, the isle-server program has the following tables:
 - _administrator_: boolean indicating whether the user is an administrator (default: `false` aside from first registered user)
 - _score_: user's accumulated score
 - _spentTime_: time user has spent on ISLE
-- _lessonData_: [lesson](#lesson)-specific user data (e.g., progress & time spent per lesson)
-- _lessonGrades_:
-- _lessonGradeMessages_:
+- _lessonData_: object with keys being lesson identifiers holding [lesson](#lesson)-specific user data (e.g., progress & time spent per lesson);
+- _lessonGrades_: object with keys being [lesson IDs](#lesson), each of which points to an object of key-value pairs, with the keys being IDs of questions in the respective lessons and the values corresponding to the awarded points for said questions
+- _lessonGradeMessages_: object with keys being [lesson IDs](#lesson), each of which points to an object of key-value pairs, with the keys being IDs of questions in the respective lessons and the values corresponding to an array of message objects
 - _badges_: an array of the badges the user has acquired 
 - _anonEmail_: automatically generated random email address used to anonymize user 
 - _anonName_: automatically generated random full name used to anonymize user 
