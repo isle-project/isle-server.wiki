@@ -143,6 +143,23 @@ As of February 2021, the isle-server program has the following tables:
 - _createdAt_: date the backup was created
 - _updatedAt_: date the backup was last updated
 
+## SketchpadOwnerData
+
+- _lesson_: [lesson](#lesson) of the sketchpad to which the sketchpad data belong
+- _id_: identifier of sketchpad in lesson to which the data belong
+- _data_: object containing sketchpad annotations from all course owners
+- _createdAt_: date sketchpad data object belonging to course owners was created
+- _updatedAt_: date sketchpad data object belonging to course owners was last updated
+
+## SketchpadUserData
+
+- _user_: [user](#user) to whom the sketchpad annotations belong
+- _lesson_: [lesson](#lesson) of the sketchpad to which the sketchpad data belong
+- _id_: identifier of sketchpad in lesson to which the data belong
+- _data_: object containing sketchpad annotations from the respective student
+- _createdAt_: date sketchpad data object belonging to student was created
+- _updatedAt_: date sketchpad data object belonging to student was last updated
+
 ## StickyNote
 
 - _title_: title of the note
