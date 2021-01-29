@@ -152,6 +152,8 @@ As of February 2021, the isle-server program has the following tables:
 - _user_: [user](#user) who created the note
 - _lesson_: [lesson](#lesson) for which the note was created
 - _visibility_: one of `private`, `public`, or `instructor` indicating who can view the note
+- _createdAt_: date sticky note was created
+- _updatedAt_: date sticky note was last updated
 
 ## TextEditorDocument
 
@@ -163,6 +165,8 @@ As of February 2021, the isle-server program has the following tables:
 - _doc_: document JSON structure
 - _comments_: array of comments left on the document
 - _steps_: array of compressed steps constituting the document's history
+- _createdAt_: date text document was created
+- _updatedAt_: date text document was last updated
 
 ## OverviewStatistics
 
@@ -183,6 +187,8 @@ As of February 2021, the isle-server program has the following tables:
 - _weeklyActiveUsers_: number of registered [users](#user) who signed in during the last 7 days
 - _monthlyActiveUsers_: number of registered [users](#user) who signed in during the last 30 days
 - _actionTypes_: key-value pairs where the keys represent the available [action types][action-types] and the values are the corresponding counts of how many of the respective actions are currently stored in the [sessiondata](#sessiondata) table  
+- _createdAt_: date overview statistics were calculated
+- _updatedAt_: date overview statistics object was last changed
 
 [mongo-db]: https://www.mongodb.com/
 [mongoose]: https://mongoosejs.com/
