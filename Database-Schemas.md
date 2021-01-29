@@ -5,6 +5,7 @@ As of January 2021, the isle-server program has the following tables:
 ## User
 
 - _email_: user email address (has to be **unique**)
+- _verifiedEmail_: Boolean indicating whether user has completed the email verification process through clicking on link in registration email
 - _name_: name of user
 - _password_: user password (at least **six** characters)
 - _organization_: organization user belongs to (by default inferred from email address)
