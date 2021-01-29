@@ -140,6 +140,8 @@ As of February 2021, the isle-server program has the following tables:
 - _filename_: name of backup *.zip file (format: `backup\_\<mo\>\_\<day\>\_\<year\>\_\<timestamp\>.zip)
 - _path_: full absolute file path
 - _size_: size of file (in bytes)
+- _createdAt_: date the backup was created
+- _updatedAt_: date the backup was last updated
 
 ## StickyNote
 
