@@ -17,17 +17,17 @@ The ISLE server should run on a POSIX-based system (preferably a Linux distribut
 We will use `nvm` (“Node.js Version Manager”) to install Node.js, the JavaScript runtime used by the ISLE server. `nvm` allows you to install the newest versions of Node.js (which are not currently available through `apt`) and manage multiple installations at once. Following the official `nvm` [documentation][nvm-docs], we can use `curl` or `wget` to download and run a script to install `nvm` in your home directory (specifically to `~/.nvm`):
 
 ```bash
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 
 ```bash
-$ wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 
 To use `nvm` right away, you need to either log out and in again or source the `~/.profile` file again:
 
 ```bash
-$ source ~/.profile
+source ~/.profile
 ```
 
 To ensure that `nvm` is up and running, we can print its version
@@ -39,7 +39,7 @@ nvm --version
 We can now install the latest LTS release of Node.js via
 
 ```bash
-$ nvm install --lts
+nvm install --lts
 ```
 
 (Tip: running `nvm ls-remote` will print a list of all available versions)
@@ -51,19 +51,19 @@ This will also install `npm`, the official package manager used by Node.js to in
 Let's first run the following command to update the packages list to ensure that you have the most recent version of the listings:
 
 ```bash
-$ sudo apt update
+sudo apt update
 ```
 
 To install MongoDB, we can use `apt` since Ubuntu's package repositories include an up-to-date version of MongoDB:
 
 ```bash
-$ sudo apt install -y mongodb
+sudo apt install -y mongodb
 ```
 
 After installation, the database server should automatically be started. To check, run
 
 ```bash
-$ sudo systemctl status mongodb
+sudo systemctl status mongodb
 ```
 
 
@@ -72,25 +72,25 @@ $ sudo systemctl status mongodb
 You can install Git by running
 
 ```bash
-$ sudo apt install git-core
+sudo apt install git-core
 ```
 
 Afterwards, you can clone the git repository to acquire the source code:
 
 ```bash
-$ git clone https://github.com/isle-project/isle-server
+git clone https://github.com/isle-project/isle-server
 ```
 
 After changing into the new directory
 
 ```bash
-$ cd isle-server
+cd isle-server
 ```
 
 we can install its external dependencies via
 
 ```bash
-$ npm install
+npm install
 ```
 
 ## Configuration
@@ -143,13 +143,13 @@ You can leave the `mongodb` field as-is unless you desire to host your MongoDB i
 We suggest to use [nginx][nginx] as the web server for the ISLE server program. You can obtain a recent version of the software via `apt`:
 
 ```bash
-$ sudo apt install nginx
+sudo apt install nginx
 ```
 
 The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
-$ sudo cp -R /path/to/isle-server/etc/nginx /etc/
+sudo cp -R /path/to/isle-server/etc/nginx /etc/
 ```
 
 Warning: you might want to backup an existing `/etc/nginx` directory first via `sudo mv /etc/nginx /etc/nginx-backup`.
@@ -157,13 +157,13 @@ Warning: you might want to backup an existing `/etc/nginx` directory first via `
 After editing the ISLE server configuration located in `sites-available` to point to the correct certificate locations and changing the server name, create a symlink to enable it:
 
 ```bash
-$ sudo ln -s /etc/nginx/sites-available/isle /etc/nginx/sites-enabled/isle
+sudo ln -s /etc/nginx/sites-available/isle /etc/nginx/sites-enabled/isle
 ```
 
 Finally, restart [nginx][nginx].
 
 ```bash
-$ sudo service nginx restart
+sudo service nginx restart
 ```
 
 ## Start the ISLE server program
