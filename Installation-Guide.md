@@ -196,7 +196,31 @@ pm2 save
 
 The ISLE server should now be up and running and accept requests!
 
-Afterwards, you will want to install the [isle-dashboard][isle-dashboard] on your remote server and locally install the [isle-editor][isle-editor] to author lessons.
+# Setting up the Dashboard 
+
+We may install a pre-built version of ISLE web front-end on our remote server by cloning the `build` branch of the [isle-dashboard][isle-dashboard] repository. 
+
+First, we move to the respective parent directory,
+
+```bash
+cd /var/www
+```
+
+and then we may run 
+
+```bash
+git clone https://github.com/isle-project/isle-dashboard.git --branch build
+```
+
+To pull in the latest build of the dashboard, from e.g. the `/var/www/isle-dashboard` directory we may run
+
+```bash
+git pull origin build
+```
+
+Navigating to the respective URL of your ISLE instance should now direct you to the login screen of the ISLE dashboard.
+
+Afterwards, you will want to locally install the [isle-editor][isle-editor] to author lessons.
 
 [certbot]: https://certbot.eff.org/instructions
 [git]: http://git-scm.com/
