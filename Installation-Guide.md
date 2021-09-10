@@ -146,6 +146,22 @@ We suggest to use [nginx][nginx] as the web server for the ISLE server program. 
 sudo apt install nginx
 ```
 
+To acquire the SSL certificate via Certbot on a fresh Ubuntu 20.0 installation, we can perform the following steps:
+We start by ensuring that the latest version of `snapd` is installed.
+
+```bash
+sudo snap install core; sudo snap refresh core
+```
+
+We install `certbot` with the command
+
+```bash
+sudo snap install --classic certbot
+```
+
+and ensure that it can run via
+
+
 The `isle-server` repository contains server configuration files for use with [nginx][nginx] in the [/etc/nginx](https://github.com/isle-project/isle-server/tree/master/etc/nginx) sub-directory. To use the contents of this configuration directory in place of the existing [nginx][nginx] configuration directory, you can copy the contents of the configuration directory to `/etc`.
 
 ```bash
